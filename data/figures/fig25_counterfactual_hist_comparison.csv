@@ -1,0 +1,8 @@
+format,label,mean_p_actual_champion,mean_p_actual_scf_pair,mean_p_actual_wcf_pair,mean_p_actual_ecf_pair,p_5_straight_west_quad_cf,odds_1_in_x_5_straight_west_quad,mean_p_top4_league_wins_cup,total_r1_pairings_changed_of_40,total_qualifier_swaps_of_80
+divisional,Divisional (Actual),0.09818,0.01583,0.10206,0.07453,0.000748,1337.4,0.54198,0,0
+conf_1_8_reseed,Conf 1–8 (Reseed),0.09894,0.01472,0.05287,0.04512,4.9e-05,20564.3,0.56311,25,0
+conf_1_8_fixed,Conf 1–8 (Fixed),0.09741,0.01453,0.0,0.03228,0.0,,0.55227,25,0
+pre_2013_reseed,Pre-2013 (Reseed),0.1009,0.01533,0.06136,0.04659,4.6e-05,21731.3,0.56073,26,0
+pre_2013_fixed,Pre-2013 (Fixed),0.09844,0.01495,0.0236,0.0337,0.0,,0.55116,26,0
+league_1_16_fixed,League 1–16 (Fixed),0.09369,0.00988,0.0718,0.07291,0.000118,8487.4,0.5624,36,5
+league_1_16_reseed,League 1–16 (Reseed),0.09657,0.00611,0.05741,0.07441,3.4e-05,29249.8,0.59758,36,5

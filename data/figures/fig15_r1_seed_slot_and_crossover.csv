@@ -1,0 +1,9 @@
+slot,series_played,high_seed_wins,low_seed_wins,high_seed_win_pct,high_seed_game_wins,low_seed_game_wins,mean_games,sweeps,game_7s,ot_games
+A1_vs_WC,5,4,1,0.8,19,11,6.0,0,1,9
+M1_vs_WC,5,5,0,1.0,20,6,5.2,2,1,4
+C1_vs_WC,5,4,1,0.8,19,10,5.8,2,3,5
+P1_vs_WC,5,5,0,1.0,20,10,6.0,0,1,7
+A2_vs_A3,5,2,3,0.4,15,17,6.4,0,3,10
+M2_vs_M3,5,4,1,0.8,18,12,6.0,0,2,7
+C2_vs_C3,5,2,3,0.4,13,17,6.0,0,1,5
+P2_vs_P3,5,3,2,0.6,16,14,6.0,0,1,7

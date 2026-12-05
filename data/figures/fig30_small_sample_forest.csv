@@ -1,0 +1,12 @@
+claim,full_claim,hypothesis,k,n,rate,ci_lo,ci_hi,p_val
+Pacific side won 4 of 5 West Finals (2022-2026 (4/5),Pacific side won 4 of 5 West Finals (2022-2026),H4,4,5,0.8,0.2836,0.9949,0.375
+Atlantic side won 4 of 5 East Finals (2022-202 (4/5),Atlantic side won 4 of 5 East Finals (2022-2026),H5,4,5,0.8,0.2836,0.9949,0.375
+Pacific P1s are 5-0 vs Central wild cards (202 (5/5),Pacific P1s are 5-0 vs Central wild cards (2022-2026),H2/H4,5,5,1.0,0.4782,1.0,0.0625
+Central C1s are 4-1 vs wild cards (3 Game 7s) (4/5),Central C1s are 4-1 vs wild cards (3 Game 7s),H4,4,5,0.8,0.2836,0.9949,0.375
+Edmonton beat LA in Round 1 four straight year (4/4),Edmonton beat LA in Round 1 four straight years (2022-2025),H2,4,4,1.0,0.3976,1.0,0.125
+Wild-card crossovers are 1-11 in Round 1 vs 1- (1/12),Wild-card crossovers are 1-11 in Round 1 vs 1-7 for non-crossovers,H4,1,12,0.0833,0.0021,0.3848,1.0
+Harder-PDI side is 5-5 in Conference Finals; m (4/10),Harder-PDI side is 5-5 in Conference Finals; more-rested team is 4-6,H4/H5,4,10,0.4,0.1216,0.7376,0.7539
+Pacific bottom-6 takes higher win rate vs EDM/ (7/19),Pacific bottom-6 takes higher win rate vs EDM/VGK (7-12) than vs non-Pacific (36-71),H7,7,19,0.3684,0.1629,0.6164,0.7972
+"Pacific bottom-6 (36-64-7, 0.369) is worse tha (36/107)","Pacific bottom-6 (36-64-7, 0.369) is worse than Metro bottom-6 (54-57-8, 0.487) vs external foes",H6,36,107,0.3364,0.248,0.4342,0.0783
+Playoff home-ice advantage (228/433 = 52.7%) (228/433),Playoff home-ice advantage (228/433 = 52.7%),Calibration,228,433,0.5266,0.4783,0.5744,0.2904
+Higher pts% team wins playoff games (229/414 = (229/414),Higher pts% team wins playoff games (229/414 = 55.3%) and series (46/72 = 63.9%),Calibration,229,414,0.5531,0.5038,0.6017,0.0344

@@ -1,0 +1,20 @@
+event,prob,category
+Headline (iv): M3 pts% < .500 (<84 pts),8e-05,headline
+Headline (iv): P3 pts% < .500 (<84 pts),0.01832,headline
+Headline (vi): All 4 West co-kings reach R2,0.02749,headline
+Pattern: EDM beats LAK in R1 (5 of 6),0.03531,pattern
+Pattern: Exact 2026 SCF rematch (CAR–VGK),0.04344,pattern
+Headline (iv): M3 win% < .500 (W < 42),0.08986,headline
+Pattern: LAK makes PO & loses R1 (6 straight),0.11493,pattern
+Pattern: All 3 5/5 duopolies continue (6/6),0.13131,pattern
+Headline (iii): CAR vs any of West 4 in Final,0.17654,headline
+Headline (v): Central team wins Pacific side,0.18175,headline
+Headline (i): WCF is COL/DAL vs EDM/VGK,0.25456,headline
+Headline (ii): Carolina reaches Final,0.31599,headline
+Headline (iv): P3 win% < .500 (W < 42),0.36552,headline
+Pattern: COL/DAL wins Central side (6/6),0.37753,pattern
+Pattern: Pacific side wins WCF (5 of 6),0.45459,pattern
+Pattern: CAR/NYR wins Metro side (6/6),0.51798,pattern
+Pattern: P1 beats Central WC in R1 (6–0),0.62348,pattern
+Pattern: EDM/VGK wins Pacific side (6/6),0.67134,pattern
+Pattern: No crossover wins opposing side,0.73313,pattern

@@ -1,0 +1,9 @@
+division,team,vs_bot6_pct,vs_bot6_rec,vs_other_pct,vs_other_rec,bot6_pts_taken,exp_bot6_pts_eb,exp_bot6_pts_raw
+Pacific,EDM,0.7727,8-2-1,0.675,12-5-3,7,8.88,6.39
+Pacific,VGK,0.5625,4-3-1,0.7045,13-4-5,9,6.74,5.03
+Metropolitan,CAR,0.7778,7-2-0,0.8158,14-2-3,5,7.2,4.76
+Metropolitan,NJD,0.7778,7-2-0,0.7,14-6-0,7,7.98,6.18
+Central,MIN,0.5714,4-3-0,0.7917,16-2-6,6,6.45,5.29
+Central,COL,0.5,3-3-2,0.775,15-4-1,10,7.96,7.07
+Atlantic,TBL,0.6667,4-2-0,0.6667,13-6-2,4,5.72,4.84
+Atlantic,OTT,0.6667,4-2-0,0.6458,14-7-3,4,5.96,5.38

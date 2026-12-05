@@ -1,0 +1,5 @@
+round,non_tied_games,fav_game_wins,obs_game_win_rate,pred_game_win_rate_mle,non_tied_series,fav_series_wins,obs_series_win_rate,pred_series_win_rate_mle,mean_pts_pct_gap
+R1,224,135,0.6027,0.5561,38,29,0.7632,0.6212,0.0714
+R2,115,58,0.5043,0.5378,20,10,0.5,0.586,0.0485
+CF,45,18,0.4,0.5453,9,3,0.3333,0.6065,0.0617
+SCF,30,18,0.6,0.5523,5,4,0.8,0.6161,0.0671

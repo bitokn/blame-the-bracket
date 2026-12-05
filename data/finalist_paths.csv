@@ -1,0 +1,21 @@
+playoff_year,team,conference,seed,round_reached,opponents_beaten,opponents_pts_pct,mean_opp_pts_pct,games_before_cf,games_before_scf
+2022,Colorado Avalanche,Western,C1,Champion,Nashville Predators; St. Louis Blues; Edmonton Oilers; Tampa Bay Lightning,0.591; 0.665; 0.634; 0.671,0.640,10,14
+2022,Tampa Bay Lightning,Eastern,A3,SCF,Toronto Maple Leafs; Florida Panthers; New York Rangers,0.701; 0.744; 0.671,0.705,11,17
+2022,New York Rangers,Eastern,M2,CF,Pittsburgh Penguins; Carolina Hurricanes,0.628; 0.707,0.668,14,NA
+2022,Edmonton Oilers,Western,P2,CF,Los Angeles Kings; Calgary Flames,0.604; 0.677,0.640,12,NA
+2023,Vegas Golden Knights,Western,P1,Champion,Winnipeg Jets; Edmonton Oilers; Dallas Stars; Florida Panthers,0.579; 0.665; 0.659; 0.561,0.616,11,17
+2023,Florida Panthers,Eastern,WC2,SCF,Boston Bruins; Toronto Maple Leafs; Carolina Hurricanes,0.823; 0.677; 0.689,0.730,12,16
+2023,Carolina Hurricanes,Eastern,M1,CF,New York Islanders; New Jersey Devils,0.567; 0.683,0.625,11,NA
+2023,Dallas Stars,Western,C2,CF,Minnesota Wild; Seattle Kraken,0.628; 0.610,0.619,13,NA
+2024,Florida Panthers,Eastern,A1,Champion,Tampa Bay Lightning; Boston Bruins; New York Rangers; Edmonton Oilers,0.598; 0.665; 0.695; 0.634,0.648,11,17
+2024,Edmonton Oilers,Western,P2,SCF,Los Angeles Kings; Vancouver Canucks; Dallas Stars,0.604; 0.665; 0.689,0.652,12,18
+2024,New York Rangers,Eastern,M1,CF,Washington Capitals; Carolina Hurricanes,0.555; 0.677,0.616,10,NA
+2024,Dallas Stars,Western,C1,CF,Vegas Golden Knights; Colorado Avalanche,0.598; 0.652,0.625,13,NA
+2025,Florida Panthers,Eastern,A3,Champion,Tampa Bay Lightning; Toronto Maple Leafs; Carolina Hurricanes; Edmonton Oilers,0.622; 0.659; 0.604; 0.616,0.625,12,17
+2025,Edmonton Oilers,Western,P3,SCF,Los Angeles Kings; Vegas Golden Knights; Dallas Stars,0.640; 0.671; 0.646,0.652,11,16
+2025,Carolina Hurricanes,Eastern,M2,CF,New Jersey Devils; Washington Capitals,0.555; 0.677,0.616,10,NA
+2025,Dallas Stars,Western,C2,CF,Colorado Avalanche; Winnipeg Jets,0.622; 0.707,0.665,13,NA
+2026,Carolina Hurricanes,Eastern,M1,Champion,Ottawa Senators; Philadelphia Flyers; Montréal Canadiens; Vegas Golden Knights,0.604; 0.598; 0.646; 0.579,0.607,8,13
+2026,Vegas Golden Knights,Western,P1,SCF,Utah Mammoth; Anaheim Ducks; Colorado Avalanche,0.561; 0.561; 0.738,0.620,12,16
+2026,Montréal Canadiens,Eastern,A3,CF,Tampa Bay Lightning; Buffalo Sabres,0.646; 0.665,0.655,14,NA
+2026,Colorado Avalanche,Western,C1,CF,Los Angeles Kings; Minnesota Wild,0.549; 0.634,0.591,9,NA

@@ -1,0 +1,11 @@
+playoff_year,conference,side_a,team_a,team_a_pdi,team_a_opp_pct,team_a_games,team_a_off_days,team_a_ex_ante_4t,side_b,team_b,team_b_pdi,team_b_opp_pct,team_b_games,team_b_off_days,team_b_ex_ante_4t,cf_winner,cf_winner_side,cf_score,harder_pdi_side,harder_opp_pct_side,harder_ex_ante_side,harder_pdi_won,more_rested_won,pdi_diff_a_minus_b
+2022,Eastern,Atlantic,TBL,0.068,0.722561,11,8,0.6814,Metropolitan,NYR,1.252,0.667683,14,1,0.6646,TBL,Atlantic,4-2,Metropolitan,Atlantic,Atlantic,False,True,-1.184
+2022,Western,Central,COL,-0.192,0.628049,10,3,0.6677,Pacific,EDM,0.189,0.640244,12,4,0.628,COL,Central,4-0,Pacific,Pacific,Central,False,False,-0.381
+2023,Eastern,Atlantic,FLA,0.919,0.75,12,5,0.6646,Metropolitan,CAR,-0.426,0.625,11,6,0.6479,FLA,Atlantic,4-0,Atlantic,Atlantic,Atlantic,True,False,1.345
+2023,Western,Central,DAL,0.372,0.618902,13,3,0.6402,Pacific,VGK,-0.169,0.621951,11,4,0.6387,VGK,Pacific,4-2,Central,Pacific,Central,False,True,0.541
+2024,Eastern,Atlantic,FLA,-0.096,0.631098,11,4,0.6387,Metropolitan,NYR,-0.57,0.615854,10,5,0.625,FLA,Atlantic,4-2,Atlantic,Atlantic,Atlantic,True,False,0.474
+2024,Western,Central,DAL,0.139,0.625,13,5,0.6524,Pacific,EDM,0.421,0.634146,12,2,0.6265,EDM,Pacific,4-2,Pacific,Pacific,Central,True,False,-0.282
+2025,Eastern,Atlantic,FLA,0.61,0.640244,12,1,0.6174,Metropolitan,CAR,-0.429,0.615854,10,4,0.5976,FLA,Atlantic,4-1,Atlantic,Atlantic,Atlantic,True,False,1.039
+2025,Western,Central,DAL,0.735,0.664634,13,3,0.6402,Pacific,EDM,-0.184,0.655488,11,6,0.6296,EDM,Pacific,4-1,Central,Central,Central,False,True,0.919
+2026,Eastern,Atlantic,MTL,1.015,0.655488,14,2,0.6418,Metropolitan,CAR,-1.958,0.60061,8,11,0.622,CAR,Metropolitan,4-1,Atlantic,Atlantic,Atlantic,False,True,2.973
+2026,Western,Central,COL,-1.116,0.591463,9,6,0.6509,Pacific,VGK,-0.581,0.560976,12,5,0.5671,VGK,Pacific,4-0,Pacific,Central,Central,True,False,-0.5350000000000001

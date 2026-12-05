@@ -1,0 +1,76 @@
+series_id,playoff_year,round,conference,bracket_side,high_team,high_seed,low_team,low_seed,winner,loser,winner_seed,wins_winner,wins_loser,games,upset,home_ice_team,ot_games
+2022-R1-E1,2022,R1,Eastern,Atlantic,Florida Panthers,A1,Washington Capitals,WC2,Florida Panthers,Washington Capitals,A1,4,2,6,N,Florida Panthers,2
+2022-R1-E2,2022,R1,Eastern,Atlantic,Toronto Maple Leafs,A2,Tampa Bay Lightning,A3,Tampa Bay Lightning,Toronto Maple Leafs,A3,4,3,7,Y,Toronto Maple Leafs,1
+2022-R1-E3,2022,R1,Eastern,Metropolitan,Carolina Hurricanes,M1,Boston Bruins,WC1,Carolina Hurricanes,Boston Bruins,M1,4,3,7,N,Carolina Hurricanes,0
+2022-R1-E4,2022,R1,Eastern,Metropolitan,New York Rangers,M2,Pittsburgh Penguins,M3,New York Rangers,Pittsburgh Penguins,M2,4,3,7,N,New York Rangers,2
+2022-R1-W1,2022,R1,Western,Central,Colorado Avalanche,C1,Nashville Predators,WC2,Colorado Avalanche,Nashville Predators,C1,4,0,4,N,Colorado Avalanche,1
+2022-R1-W2,2022,R1,Western,Central,Minnesota Wild,C2,St. Louis Blues,C3,St. Louis Blues,Minnesota Wild,C3,4,2,6,Y,Minnesota Wild,0
+2022-R1-W3,2022,R1,Western,Pacific,Calgary Flames,P1,Dallas Stars,WC1,Calgary Flames,Dallas Stars,P1,4,3,7,N,Calgary Flames,1
+2022-R1-W4,2022,R1,Western,Pacific,Edmonton Oilers,P2,Los Angeles Kings,P3,Edmonton Oilers,Los Angeles Kings,P2,4,3,7,N,Edmonton Oilers,1
+2022-R2-E1,2022,R2,Eastern,Atlantic,Florida Panthers,A1,Tampa Bay Lightning,A3,Tampa Bay Lightning,Florida Panthers,A3,4,0,4,Y,Florida Panthers,0
+2022-R2-E2,2022,R2,Eastern,Metropolitan,Carolina Hurricanes,M1,New York Rangers,M2,New York Rangers,Carolina Hurricanes,M2,4,3,7,Y,Carolina Hurricanes,1
+2022-R2-W1,2022,R2,Western,Central,Colorado Avalanche,C1,St. Louis Blues,C3,Colorado Avalanche,St. Louis Blues,C1,4,2,6,N,Colorado Avalanche,2
+2022-R2-W2,2022,R2,Western,Pacific,Calgary Flames,P1,Edmonton Oilers,P2,Edmonton Oilers,Calgary Flames,P2,4,1,5,Y,Calgary Flames,1
+2022-CF-E,2022,CF,Eastern,Eastern,New York Rangers,M2,Tampa Bay Lightning,A3,Tampa Bay Lightning,New York Rangers,A3,4,2,6,N,New York Rangers,0
+2022-CF-W,2022,CF,Western,Western,Colorado Avalanche,C1,Edmonton Oilers,P2,Colorado Avalanche,Edmonton Oilers,C1,4,0,4,N,Colorado Avalanche,1
+2022-SCF,2022,SCF,Interconference,Final,Colorado Avalanche,C1,Tampa Bay Lightning,A3,Colorado Avalanche,Tampa Bay Lightning,C1,4,2,6,N,Colorado Avalanche,2
+2023-R1-E1,2023,R1,Eastern,Atlantic,Boston Bruins,A1,Florida Panthers,WC2,Florida Panthers,Boston Bruins,WC2,4,3,7,Y,Boston Bruins,2
+2023-R1-E2,2023,R1,Eastern,Atlantic,Toronto Maple Leafs,A2,Tampa Bay Lightning,A3,Toronto Maple Leafs,Tampa Bay Lightning,A2,4,2,6,N,Toronto Maple Leafs,3
+2023-R1-E3,2023,R1,Eastern,Metropolitan,Carolina Hurricanes,M1,New York Islanders,WC1,Carolina Hurricanes,New York Islanders,M1,4,2,6,N,Carolina Hurricanes,2
+2023-R1-E4,2023,R1,Eastern,Metropolitan,New Jersey Devils,M2,New York Rangers,M3,New Jersey Devils,New York Rangers,M2,4,3,7,N,New Jersey Devils,1
+2023-R1-W1,2023,R1,Western,Central,Colorado Avalanche,C1,Seattle Kraken,WC1,Seattle Kraken,Colorado Avalanche,WC1,4,3,7,Y,Colorado Avalanche,1
+2023-R1-W2,2023,R1,Western,Central,Dallas Stars,C2,Minnesota Wild,C3,Dallas Stars,Minnesota Wild,C2,4,2,6,N,Dallas Stars,1
+2023-R1-W3,2023,R1,Western,Pacific,Vegas Golden Knights,P1,Winnipeg Jets,WC2,Vegas Golden Knights,Winnipeg Jets,P1,4,1,5,N,Vegas Golden Knights,1
+2023-R1-W4,2023,R1,Western,Pacific,Edmonton Oilers,P2,Los Angeles Kings,P3,Edmonton Oilers,Los Angeles Kings,P2,4,2,6,N,Edmonton Oilers,3
+2023-R2-E1,2023,R2,Eastern,Atlantic,Toronto Maple Leafs,A2,Florida Panthers,WC2,Florida Panthers,Toronto Maple Leafs,WC2,4,1,5,Y,Toronto Maple Leafs,2
+2023-R2-E2,2023,R2,Eastern,Metropolitan,Carolina Hurricanes,M1,New Jersey Devils,M2,Carolina Hurricanes,New Jersey Devils,M1,4,1,5,N,Carolina Hurricanes,1
+2023-R2-W1,2023,R2,Western,Central,Dallas Stars,C2,Seattle Kraken,WC1,Dallas Stars,Seattle Kraken,C2,4,3,7,N,Dallas Stars,1
+2023-R2-W2,2023,R2,Western,Pacific,Vegas Golden Knights,P1,Edmonton Oilers,P2,Vegas Golden Knights,Edmonton Oilers,P1,4,2,6,N,Vegas Golden Knights,0
+2023-CF-E,2023,CF,Eastern,Eastern,Carolina Hurricanes,M1,Florida Panthers,WC2,Florida Panthers,Carolina Hurricanes,WC2,4,0,4,Y,Carolina Hurricanes,2
+2023-CF-W,2023,CF,Western,Western,Vegas Golden Knights,P1,Dallas Stars,C2,Vegas Golden Knights,Dallas Stars,P1,4,2,6,N,Vegas Golden Knights,3
+2023-SCF,2023,SCF,Interconference,Final,Vegas Golden Knights,P1,Florida Panthers,WC2,Vegas Golden Knights,Florida Panthers,P1,4,1,5,N,Vegas Golden Knights,1
+2024-R1-E1,2024,R1,Eastern,Atlantic,Florida Panthers,A1,Tampa Bay Lightning,WC1,Florida Panthers,Tampa Bay Lightning,A1,4,1,5,N,Florida Panthers,1
+2024-R1-E2,2024,R1,Eastern,Atlantic,Boston Bruins,A2,Toronto Maple Leafs,A3,Boston Bruins,Toronto Maple Leafs,A2,4,3,7,N,Boston Bruins,2
+2024-R1-E3,2024,R1,Eastern,Metropolitan,New York Rangers,M1,Washington Capitals,WC2,New York Rangers,Washington Capitals,M1,4,0,4,N,New York Rangers,0
+2024-R1-E4,2024,R1,Eastern,Metropolitan,Carolina Hurricanes,M2,New York Islanders,M3,Carolina Hurricanes,New York Islanders,M2,4,1,5,N,Carolina Hurricanes,1
+2024-R1-W1,2024,R1,Western,Central,Dallas Stars,C1,Vegas Golden Knights,WC2,Dallas Stars,Vegas Golden Knights,C1,4,3,7,N,Dallas Stars,1
+2024-R1-W2,2024,R1,Western,Central,Winnipeg Jets,C2,Colorado Avalanche,C3,Colorado Avalanche,Winnipeg Jets,C3,4,1,5,Y,Winnipeg Jets,0
+2024-R1-W3,2024,R1,Western,Pacific,Vancouver Canucks,P1,Nashville Predators,WC1,Vancouver Canucks,Nashville Predators,P1,4,2,6,N,Vancouver Canucks,1
+2024-R1-W4,2024,R1,Western,Pacific,Edmonton Oilers,P2,Los Angeles Kings,P3,Edmonton Oilers,Los Angeles Kings,P2,4,1,5,N,Edmonton Oilers,1
+2024-R2-E1,2024,R2,Eastern,Atlantic,Florida Panthers,A1,Boston Bruins,A2,Florida Panthers,Boston Bruins,A1,4,2,6,N,Florida Panthers,0
+2024-R2-E2,2024,R2,Eastern,Metropolitan,New York Rangers,M1,Carolina Hurricanes,M2,New York Rangers,Carolina Hurricanes,M1,4,2,6,N,New York Rangers,2
+2024-R2-W1,2024,R2,Western,Central,Dallas Stars,C1,Colorado Avalanche,C3,Dallas Stars,Colorado Avalanche,C1,4,2,6,N,Dallas Stars,2
+2024-R2-W2,2024,R2,Western,Pacific,Vancouver Canucks,P1,Edmonton Oilers,P2,Edmonton Oilers,Vancouver Canucks,P2,4,3,7,Y,Vancouver Canucks,1
+2024-CF-E,2024,CF,Eastern,Eastern,New York Rangers,M1,Florida Panthers,A1,Florida Panthers,New York Rangers,A1,4,2,6,Y,New York Rangers,3
+2024-CF-W,2024,CF,Western,Western,Dallas Stars,C1,Edmonton Oilers,P2,Edmonton Oilers,Dallas Stars,P2,4,2,6,Y,Dallas Stars,1
+2024-SCF,2024,SCF,Interconference,Final,Florida Panthers,A1,Edmonton Oilers,P2,Florida Panthers,Edmonton Oilers,A1,4,3,7,N,Florida Panthers,0
+2025-R1-E1,2025,R1,Eastern,Atlantic,Toronto Maple Leafs,A1,Ottawa Senators,WC1,Toronto Maple Leafs,Ottawa Senators,A1,4,2,6,N,Toronto Maple Leafs,3
+2025-R1-E2,2025,R1,Eastern,Atlantic,Tampa Bay Lightning,A2,Florida Panthers,A3,Florida Panthers,Tampa Bay Lightning,A3,4,1,5,Y,Tampa Bay Lightning,0
+2025-R1-E3,2025,R1,Eastern,Metropolitan,Washington Capitals,M1,Montréal Canadiens,WC2,Washington Capitals,Montréal Canadiens,M1,4,1,5,N,Washington Capitals,1
+2025-R1-E4,2025,R1,Eastern,Metropolitan,Carolina Hurricanes,M2,New Jersey Devils,M3,Carolina Hurricanes,New Jersey Devils,M2,4,1,5,N,Carolina Hurricanes,2
+2025-R1-W1,2025,R1,Western,Central,Winnipeg Jets,C1,St. Louis Blues,WC2,Winnipeg Jets,St. Louis Blues,C1,4,3,7,N,Winnipeg Jets,1
+2025-R1-W2,2025,R1,Western,Central,Dallas Stars,C2,Colorado Avalanche,C3,Dallas Stars,Colorado Avalanche,C2,4,3,7,N,Dallas Stars,2
+2025-R1-W3,2025,R1,Western,Pacific,Vegas Golden Knights,P1,Minnesota Wild,WC1,Vegas Golden Knights,Minnesota Wild,P1,4,2,6,N,Vegas Golden Knights,2
+2025-R1-W4,2025,R1,Western,Pacific,Los Angeles Kings,P2,Edmonton Oilers,P3,Edmonton Oilers,Los Angeles Kings,P3,4,2,6,Y,Los Angeles Kings,1
+2025-R2-E1,2025,R2,Eastern,Atlantic,Toronto Maple Leafs,A1,Florida Panthers,A3,Florida Panthers,Toronto Maple Leafs,A3,4,3,7,Y,Toronto Maple Leafs,1
+2025-R2-E2,2025,R2,Eastern,Metropolitan,Washington Capitals,M1,Carolina Hurricanes,M2,Carolina Hurricanes,Washington Capitals,M2,4,1,5,Y,Washington Capitals,1
+2025-R2-W1,2025,R2,Western,Central,Winnipeg Jets,C1,Dallas Stars,C2,Dallas Stars,Winnipeg Jets,C2,4,2,6,Y,Winnipeg Jets,1
+2025-R2-W2,2025,R2,Western,Pacific,Vegas Golden Knights,P1,Edmonton Oilers,P3,Edmonton Oilers,Vegas Golden Knights,P3,4,1,5,Y,Vegas Golden Knights,2
+2025-CF-E,2025,CF,Eastern,Eastern,Carolina Hurricanes,M2,Florida Panthers,A3,Florida Panthers,Carolina Hurricanes,A3,4,1,5,Y,Carolina Hurricanes,0
+2025-CF-W,2025,CF,Western,Western,Dallas Stars,C2,Edmonton Oilers,P3,Edmonton Oilers,Dallas Stars,P3,4,1,5,Y,Dallas Stars,0
+2025-SCF,2025,SCF,Interconference,Final,Edmonton Oilers,P3,Florida Panthers,A3,Florida Panthers,Edmonton Oilers,A3,4,2,6,Y,Edmonton Oilers,3
+2026-R1-E1,2026,R1,Eastern,Atlantic,Buffalo Sabres,A1,Boston Bruins,WC1,Buffalo Sabres,Boston Bruins,A1,4,2,6,N,Buffalo Sabres,1
+2026-R1-E2,2026,R1,Eastern,Atlantic,Tampa Bay Lightning,A2,Montréal Canadiens,A3,Montréal Canadiens,Tampa Bay Lightning,A3,4,3,7,N,Tampa Bay Lightning,4
+2026-R1-E3,2026,R1,Eastern,Metropolitan,Carolina Hurricanes,M1,Ottawa Senators,WC2,Carolina Hurricanes,Ottawa Senators,M1,4,0,4,N,Carolina Hurricanes,1
+2026-R1-E4,2026,R1,Eastern,Metropolitan,Pittsburgh Penguins,M2,Philadelphia Flyers,M3,Philadelphia Flyers,Pittsburgh Penguins,M3,4,2,6,N,Pittsburgh Penguins,1
+2026-R1-W1,2026,R1,Western,Central,Colorado Avalanche,C1,Los Angeles Kings,WC2,Colorado Avalanche,Los Angeles Kings,C1,4,0,4,N,Colorado Avalanche,1
+2026-R1-W2,2026,R1,Western,Central,Dallas Stars,C2,Minnesota Wild,C3,Minnesota Wild,Dallas Stars,C3,4,2,6,Y,Dallas Stars,2
+2026-R1-W3,2026,R1,Western,Pacific,Vegas Golden Knights,P1,Utah Mammoth,WC1,Vegas Golden Knights,Utah Mammoth,P1,4,2,6,N,Vegas Golden Knights,2
+2026-R1-W4,2026,R1,Western,Pacific,Edmonton Oilers,P2,Anaheim Ducks,P3,Anaheim Ducks,Edmonton Oilers,P3,4,2,6,Y,Edmonton Oilers,1
+2026-R2-E1,2026,R2,Eastern,Atlantic,Buffalo Sabres,A1,Montréal Canadiens,A3,Montréal Canadiens,Buffalo Sabres,A3,4,3,7,Y,Buffalo Sabres,1
+2026-R2-E2,2026,R2,Eastern,Metropolitan,Carolina Hurricanes,M1,Philadelphia Flyers,M3,Carolina Hurricanes,Philadelphia Flyers,M1,4,0,4,N,Carolina Hurricanes,2
+2026-R2-W1,2026,R2,Western,Central,Colorado Avalanche,C1,Minnesota Wild,C3,Colorado Avalanche,Minnesota Wild,C1,4,1,5,N,Colorado Avalanche,1
+2026-R2-W2,2026,R2,Western,Pacific,Vegas Golden Knights,P1,Anaheim Ducks,P3,Vegas Golden Knights,Anaheim Ducks,P1,4,2,6,N,Vegas Golden Knights,1
+2026-CF-E,2026,CF,Eastern,Eastern,Carolina Hurricanes,M1,Montréal Canadiens,A3,Carolina Hurricanes,Montréal Canadiens,M1,4,1,5,N,Carolina Hurricanes,2
+2026-CF-W,2026,CF,Western,Western,Colorado Avalanche,C1,Vegas Golden Knights,P1,Vegas Golden Knights,Colorado Avalanche,P1,4,0,4,Y,Colorado Avalanche,0
+2026-SCF,2026,SCF,Interconference,Final,Carolina Hurricanes,M1,Vegas Golden Knights,P1,Carolina Hurricanes,Vegas Golden Knights,M1,4,2,6,N,Carolina Hurricanes,2

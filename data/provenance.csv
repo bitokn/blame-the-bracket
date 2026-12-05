@@ -1,0 +1,150 @@
+source,url_or_title,revision_or_fetch_time,cache_path
+hockey_reference,Hockey-Reference NHL_2022 (2021-22),2026-12-04T22:08:03Z,nhl_format/cache/hockeyref/NHL_2022.html
+hockey_reference,Hockey-Reference NHL_2023 (2022-23),2026-12-04T22:08:07Z,nhl_format/cache/hockeyref/NHL_2023.html
+hockey_reference,Hockey-Reference NHL_2024 (2023-24),2026-12-04T22:08:10Z,nhl_format/cache/hockeyref/NHL_2024.html
+hockey_reference,Hockey-Reference NHL_2025 (2024-25),2026-12-04T22:08:14Z,nhl_format/cache/hockeyref/NHL_2025.html
+hockey_reference,Hockey-Reference NHL_2026 (2025-26),2026-12-04T22:08:17Z,nhl_format/cache/hockeyref/NHL_2026.html
+hockey_reference,Hockey-Reference NHL_2027 (2026-27),2026-12-04T22:08:21Z,nhl_format/cache/hockeyref/NHL_2027.html
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/club_schedule_20262027_ANA.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/club_schedule_20262027_BOS.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/BUF/20262027,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/club_schedule_20262027_BUF.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/CAR/20262027,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/club_schedule_20262027_CAR.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/CBJ/20262027,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/club_schedule_20262027_CBJ.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/CGY/20262027,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/club_schedule_20262027_CGY.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/CHI/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_CHI.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/COL/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_COL.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/DAL/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_DAL.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/DET/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_DET.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/EDM/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_EDM.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_FLA.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/LAK/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_LAK.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/MIN/20262027,2026-12-04T22:07:38Z,nhl_format/cache/nhl_api/club_schedule_20262027_MIN.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_MTL.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_NJD.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/NSH/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_NSH.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/NYI/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_NYI.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_NYR.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/OTT/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_OTT.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/PHI/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_PHI.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_PIT.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/SEA/20262027,2026-12-04T22:07:39Z,nhl_format/cache/nhl_api/club_schedule_20262027_SEA.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_SJS.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/STL/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_STL.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/TBL/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_TBL.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/TOR/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_TOR.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/UTA/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_UTA.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/VAN/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_VAN.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_VGK.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/WPG/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_WPG.json
+nhl_api,https://api-web.nhle.com/v1/club-schedule-season/WSH/20262027,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/club_schedule_20262027_WSH.json
+nhl_api,https://api.nhle.com/stats/rest/en/franchise,2026-12-04T22:07:36Z,nhl_format/cache/nhl_api/franchise.json
+nhl_api,https://api-web.nhle.com/v1/playoff-bracket/2022,2026-12-04T22:07:40Z,nhl_format/cache/nhl_api/playoff_bracket_2022.json
+nhl_api,https://api-web.nhle.com/v1/playoff-bracket/2023,2026-12-04T22:07:44Z,nhl_format/cache/nhl_api/playoff_bracket_2023.json
+nhl_api,https://api-web.nhle.com/v1/playoff-bracket/2024,2026-12-04T22:07:47Z,nhl_format/cache/nhl_api/playoff_bracket_2024.json
+nhl_api,https://api-web.nhle.com/v1/playoff-bracket/2025,2026-12-04T22:07:51Z,nhl_format/cache/nhl_api/playoff_bracket_2025.json
+nhl_api,https://api-web.nhle.com/v1/playoff-bracket/2026,2026-12-04T22:07:54Z,nhl_format/cache/nhl_api/playoff_bracket_2026.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/a,2026-12-04T22:07:41Z,nhl_format/cache/nhl_api/playoff_series_20212022_a.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/b,2026-12-04T22:07:41Z,nhl_format/cache/nhl_api/playoff_series_20212022_b.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/c,2026-12-04T22:07:41Z,nhl_format/cache/nhl_api/playoff_series_20212022_c.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/d,2026-12-04T22:07:41Z,nhl_format/cache/nhl_api/playoff_series_20212022_d.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/e,2026-12-04T22:07:42Z,nhl_format/cache/nhl_api/playoff_series_20212022_e.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/f,2026-12-04T22:07:42Z,nhl_format/cache/nhl_api/playoff_series_20212022_f.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/g,2026-12-04T22:07:42Z,nhl_format/cache/nhl_api/playoff_series_20212022_g.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/h,2026-12-04T22:07:42Z,nhl_format/cache/nhl_api/playoff_series_20212022_h.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/i,2026-12-04T22:07:42Z,nhl_format/cache/nhl_api/playoff_series_20212022_i.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/j,2026-12-04T22:07:43Z,nhl_format/cache/nhl_api/playoff_series_20212022_j.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/k,2026-12-04T22:07:43Z,nhl_format/cache/nhl_api/playoff_series_20212022_k.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/l,2026-12-04T22:07:43Z,nhl_format/cache/nhl_api/playoff_series_20212022_l.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/m,2026-12-04T22:07:43Z,nhl_format/cache/nhl_api/playoff_series_20212022_m.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/n,2026-12-04T22:07:44Z,nhl_format/cache/nhl_api/playoff_series_20212022_n.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20212022/o,2026-12-04T22:07:44Z,nhl_format/cache/nhl_api/playoff_series_20212022_o.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/a,2026-12-04T22:07:44Z,nhl_format/cache/nhl_api/playoff_series_20222023_a.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/b,2026-12-04T22:07:44Z,nhl_format/cache/nhl_api/playoff_series_20222023_b.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/c,2026-12-04T22:07:45Z,nhl_format/cache/nhl_api/playoff_series_20222023_c.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/d,2026-12-04T22:07:45Z,nhl_format/cache/nhl_api/playoff_series_20222023_d.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/e,2026-12-04T22:07:45Z,nhl_format/cache/nhl_api/playoff_series_20222023_e.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/f,2026-12-04T22:07:45Z,nhl_format/cache/nhl_api/playoff_series_20222023_f.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/g,2026-12-04T22:07:45Z,nhl_format/cache/nhl_api/playoff_series_20222023_g.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/h,2026-12-04T22:07:46Z,nhl_format/cache/nhl_api/playoff_series_20222023_h.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/i,2026-12-04T22:07:46Z,nhl_format/cache/nhl_api/playoff_series_20222023_i.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/j,2026-12-04T22:07:46Z,nhl_format/cache/nhl_api/playoff_series_20222023_j.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/k,2026-12-04T22:07:46Z,nhl_format/cache/nhl_api/playoff_series_20222023_k.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/l,2026-12-04T22:07:46Z,nhl_format/cache/nhl_api/playoff_series_20222023_l.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/m,2026-12-04T22:07:47Z,nhl_format/cache/nhl_api/playoff_series_20222023_m.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/n,2026-12-04T22:07:47Z,nhl_format/cache/nhl_api/playoff_series_20222023_n.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20222023/o,2026-12-04T22:07:47Z,nhl_format/cache/nhl_api/playoff_series_20222023_o.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/a,2026-12-04T22:07:47Z,nhl_format/cache/nhl_api/playoff_series_20232024_a.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/b,2026-12-04T22:07:48Z,nhl_format/cache/nhl_api/playoff_series_20232024_b.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/c,2026-12-04T22:07:48Z,nhl_format/cache/nhl_api/playoff_series_20232024_c.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/d,2026-12-04T22:07:48Z,nhl_format/cache/nhl_api/playoff_series_20232024_d.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/e,2026-12-04T22:07:48Z,nhl_format/cache/nhl_api/playoff_series_20232024_e.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/f,2026-12-04T22:07:49Z,nhl_format/cache/nhl_api/playoff_series_20232024_f.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/g,2026-12-04T22:07:49Z,nhl_format/cache/nhl_api/playoff_series_20232024_g.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/h,2026-12-04T22:07:49Z,nhl_format/cache/nhl_api/playoff_series_20232024_h.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/i,2026-12-04T22:07:49Z,nhl_format/cache/nhl_api/playoff_series_20232024_i.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/j,2026-12-04T22:07:50Z,nhl_format/cache/nhl_api/playoff_series_20232024_j.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/k,2026-12-04T22:07:50Z,nhl_format/cache/nhl_api/playoff_series_20232024_k.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/l,2026-12-04T22:07:50Z,nhl_format/cache/nhl_api/playoff_series_20232024_l.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/m,2026-12-04T22:07:50Z,nhl_format/cache/nhl_api/playoff_series_20232024_m.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/n,2026-12-04T22:07:50Z,nhl_format/cache/nhl_api/playoff_series_20232024_n.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20232024/o,2026-12-04T22:07:51Z,nhl_format/cache/nhl_api/playoff_series_20232024_o.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/a,2026-12-04T22:07:51Z,nhl_format/cache/nhl_api/playoff_series_20242025_a.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/b,2026-12-04T22:07:51Z,nhl_format/cache/nhl_api/playoff_series_20242025_b.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/c,2026-12-04T22:07:51Z,nhl_format/cache/nhl_api/playoff_series_20242025_c.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/d,2026-12-04T22:07:52Z,nhl_format/cache/nhl_api/playoff_series_20242025_d.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/e,2026-12-04T22:07:52Z,nhl_format/cache/nhl_api/playoff_series_20242025_e.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/f,2026-12-04T22:07:52Z,nhl_format/cache/nhl_api/playoff_series_20242025_f.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/g,2026-12-04T22:07:52Z,nhl_format/cache/nhl_api/playoff_series_20242025_g.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/h,2026-12-04T22:07:53Z,nhl_format/cache/nhl_api/playoff_series_20242025_h.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/i,2026-12-04T22:07:53Z,nhl_format/cache/nhl_api/playoff_series_20242025_i.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/j,2026-12-04T22:07:53Z,nhl_format/cache/nhl_api/playoff_series_20242025_j.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/k,2026-12-04T22:07:53Z,nhl_format/cache/nhl_api/playoff_series_20242025_k.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/l,2026-12-04T22:07:53Z,nhl_format/cache/nhl_api/playoff_series_20242025_l.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/m,2026-12-04T22:07:54Z,nhl_format/cache/nhl_api/playoff_series_20242025_m.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/n,2026-12-04T22:07:54Z,nhl_format/cache/nhl_api/playoff_series_20242025_n.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20242025/o,2026-12-04T22:07:54Z,nhl_format/cache/nhl_api/playoff_series_20242025_o.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/a,2026-12-04T22:07:54Z,nhl_format/cache/nhl_api/playoff_series_20252026_a.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/b,2026-12-04T22:07:55Z,nhl_format/cache/nhl_api/playoff_series_20252026_b.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/c,2026-12-04T22:07:55Z,nhl_format/cache/nhl_api/playoff_series_20252026_c.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/d,2026-12-04T22:07:55Z,nhl_format/cache/nhl_api/playoff_series_20252026_d.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/e,2026-12-04T22:07:55Z,nhl_format/cache/nhl_api/playoff_series_20252026_e.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/f,2026-12-04T22:07:55Z,nhl_format/cache/nhl_api/playoff_series_20252026_f.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/g,2026-12-04T22:07:56Z,nhl_format/cache/nhl_api/playoff_series_20252026_g.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/h,2026-12-04T22:07:56Z,nhl_format/cache/nhl_api/playoff_series_20252026_h.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/i,2026-12-04T22:07:56Z,nhl_format/cache/nhl_api/playoff_series_20252026_i.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/j,2026-12-04T22:07:56Z,nhl_format/cache/nhl_api/playoff_series_20252026_j.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/k,2026-12-04T22:07:56Z,nhl_format/cache/nhl_api/playoff_series_20252026_k.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/l,2026-12-04T22:07:57Z,nhl_format/cache/nhl_api/playoff_series_20252026_l.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/m,2026-12-04T22:07:57Z,nhl_format/cache/nhl_api/playoff_series_20252026_m.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/n,2026-12-04T22:07:57Z,nhl_format/cache/nhl_api/playoff_series_20252026_n.json
+nhl_api,https://api-web.nhle.com/v1/schedule/playoff-series/20252026/o,2026-12-04T22:07:57Z,nhl_format/cache/nhl_api/playoff_series_20252026_o.json
+nhl_api,https://api-web.nhle.com/v1/standings/2022-05-01,2026-12-04T22:07:36Z,nhl_format/cache/nhl_api/standings_20212022_2022-05-01.json
+nhl_api,https://api-web.nhle.com/v1/standings/2023-04-14,2026-12-04T22:07:36Z,nhl_format/cache/nhl_api/standings_20222023_2023-04-14.json
+nhl_api,https://api-web.nhle.com/v1/standings/2024-04-18,2026-12-04T22:07:36Z,nhl_format/cache/nhl_api/standings_20232024_2024-04-18.json
+nhl_api,https://api-web.nhle.com/v1/standings/2025-04-17,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/standings_20242025_2025-04-17.json
+nhl_api,https://api-web.nhle.com/v1/standings/2026-04-17,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/standings_20252026_2026-04-17.json
+nhl_api,https://api-web.nhle.com/v1/standings/now,2026-12-04T22:07:37Z,nhl_format/cache/nhl_api/standings_20262027_current.json
+nhl_api,https://api-web.nhle.com/v1/standings-season,2026-12-04T22:07:36Z,nhl_format/cache/nhl_api/standings_season.json
+nhl_api,https://api.nhle.com/stats/rest/en/team,2026-12-04T22:07:36Z,nhl_format/cache/nhl_api/team.json
+wikipedia,2022 Stanley Cup playoffs (rendered HTML),rev 1386505459; fetched 2026-12-04T22:08:01Z,nhl_format/cache/wikipedia/playoffs_2022.html
+wikipedia,2022 Stanley Cup playoffs (wikitext via API),rev 1386505459 (2026-11-18T22:39:48Z); fetched 2026-12-04T22:08:01Z,nhl_format/cache/wikipedia/playoffs_2022_api.json
+wikipedia,2023 Stanley Cup playoffs (rendered HTML),rev 1366072463; fetched 2026-12-04T22:08:02Z,nhl_format/cache/wikipedia/playoffs_2023.html
+wikipedia,2023 Stanley Cup playoffs (wikitext via API),rev 1366072463 (2026-07-26T03:15:17Z); fetched 2026-12-04T22:08:01Z,nhl_format/cache/wikipedia/playoffs_2023_api.json
+wikipedia,2024 Stanley Cup playoffs (rendered HTML),rev 1387567263; fetched 2026-12-04T22:08:02Z,nhl_format/cache/wikipedia/playoffs_2024.html
+wikipedia,2024 Stanley Cup playoffs (wikitext via API),rev 1387567263 (2026-11-24T15:52:54Z); fetched 2026-12-04T22:08:02Z,nhl_format/cache/wikipedia/playoffs_2024_api.json
+wikipedia,2025 Stanley Cup playoffs (rendered HTML),rev 1384890788; fetched 2026-12-04T22:08:03Z,nhl_format/cache/wikipedia/playoffs_2025.html
+wikipedia,2025 Stanley Cup playoffs (wikitext via API),rev 1384890788 (2026-11-10T17:25:20Z); fetched 2026-12-04T22:08:02Z,nhl_format/cache/wikipedia/playoffs_2025_api.json
+wikipedia,2026 Stanley Cup playoffs (rendered HTML),rev 1383290692; fetched 2026-12-04T22:08:03Z,nhl_format/cache/wikipedia/playoffs_2026.html
+wikipedia,2026 Stanley Cup playoffs (wikitext via API),rev 1383290692 (2026-11-01T23:30:48Z); fetched 2026-12-04T22:08:03Z,nhl_format/cache/wikipedia/playoffs_2026_api.json
+wikipedia,2021–22 NHL season (rendered HTML),rev 1386503433; fetched 2026-12-04T22:07:58Z,nhl_format/cache/wikipedia/season_20212022.html
+wikipedia,2021–22 NHL season (wikitext via API),rev 1386503433 (2026-11-18T22:26:57Z); fetched 2026-12-04T22:07:58Z,nhl_format/cache/wikipedia/season_20212022_api.json
+wikipedia,2022–23 NHL season (rendered HTML),rev 1386952241; fetched 2026-12-04T22:07:58Z,nhl_format/cache/wikipedia/season_20222023.html
+wikipedia,2022–23 NHL season (wikitext via API),rev 1386952241 (2026-11-21T17:44:25Z); fetched 2026-12-04T22:07:58Z,nhl_format/cache/wikipedia/season_20222023_api.json
+wikipedia,2023–24 NHL season (rendered HTML),rev 1387994827; fetched 2026-12-04T22:07:59Z,nhl_format/cache/wikipedia/season_20232024.html
+wikipedia,2023–24 NHL season (wikitext via API),rev 1387994827 (2026-11-26T07:36:36Z); fetched 2026-12-04T22:07:59Z,nhl_format/cache/wikipedia/season_20232024_api.json
+wikipedia,2024–25 NHL season (rendered HTML),rev 1385536925; fetched 2026-12-04T22:07:59Z,nhl_format/cache/wikipedia/season_20242025.html
+wikipedia,2024–25 NHL season (wikitext via API),rev 1385536925 (2026-11-13T20:42:50Z); fetched 2026-12-04T22:07:59Z,nhl_format/cache/wikipedia/season_20242025_api.json
+wikipedia,2025–26 NHL season (rendered HTML),rev 1388928417; fetched 2026-12-04T22:08:00Z,nhl_format/cache/wikipedia/season_20252026.html
+wikipedia,2025–26 NHL season (wikitext via API),rev 1388928417 (2026-11-30T23:30:10Z); fetched 2026-12-04T22:08:00Z,nhl_format/cache/wikipedia/season_20252026_api.json
+wikipedia,2026–27 NHL season (rendered HTML),rev 1389575157; fetched 2026-12-04T22:08:00Z,nhl_format/cache/wikipedia/season_20262027.html
+wikipedia,2026–27 NHL season (wikitext via API),rev 1389575157 (2026-12-04T14:34:08Z); fetched 2026-12-04T22:08:00Z,nhl_format/cache/wikipedia/season_20262027_api.json

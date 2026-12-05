@@ -1,0 +1,33 @@
+abbr,team,division,gp,pts,pts_pct_exact,rank_pts_pct,rank_raw_pts,calc_div_rank,rank_shift
+CAR,Carolina Hurricanes,Metropolitan,28,45,0.8035714285714286,1,2,1,-1
+MIN,Minnesota Wild,Central,31,46,0.7419354838709677,2,1,1,1
+NJD,New Jersey Devils,Metropolitan,29,42,0.7241379310344828,3,4,2,-1
+EDM,Edmonton Oilers,Pacific,31,44,0.7096774193548387,4,3,1,1
+COL,Colorado Avalanche,Central,28,39,0.6964285714285714,5,6,2,-1
+TBL,Tampa Bay Lightning,Atlantic,27,36,0.6666666666666666,6,9,3,-3
+VGK,Vegas Golden Knights,Pacific,30,40,0.6666666666666666,7,5,2,2
+OTT,Ottawa Senators,Atlantic,30,39,0.65,8,7,1,1
+NSH,Nashville Predators,Central,28,36,0.6428571428571429,9,10,3,-1
+DAL,Dallas Stars,Central,28,36,0.6428571428571429,10,11,4,-1
+FLA,Florida Panthers,Atlantic,29,37,0.6379310344827587,11,8,2,3
+BOS,Boston Bruins,Atlantic,27,33,0.6111111111111112,12,13,4,-1
+NYI,New York Islanders,Metropolitan,28,33,0.5892857142857143,13,14,3,-1
+MTL,Montréal Canadiens,Atlantic,29,33,0.5689655172413793,14,15,5,-1
+UTA,Utah Mammoth,Central,31,35,0.5645161290322581,15,12,5,3
+NYR,New York Rangers,Metropolitan,28,31,0.5535714285714286,16,17,4,-1
+STL,St. Louis Blues,Central,28,31,0.5535714285714286,17,18,7,-1
+WPG,Winnipeg Jets,Central,30,33,0.55,18,16,6,2
+SEA,Seattle Kraken,Pacific,26,28,0.5384615384615384,19,20,3,-1
+BUF,Buffalo Sabres,Atlantic,28,29,0.5178571428571429,20,19,6,1
+WSH,Washington Capitals,Metropolitan,26,26,0.5,21,21,5,0
+LAK,Los Angeles Kings,Pacific,26,24,0.46153846153846156,22,28,7,-6
+ANA,Anaheim Ducks,Pacific,29,26,0.4482758620689655,23,22,4,1
+CHI,Chicago Blackhawks,Central,29,26,0.4482758620689655,24,23,8,1
+CBJ,Columbus Blue Jackets,Metropolitan,26,23,0.4423076923076923,25,29,7,-4
+CGY,Calgary Flames,Pacific,30,26,0.43333333333333335,26,24,5,2
+TOR,Toronto Maple Leafs,Atlantic,30,26,0.43333333333333335,27,25,7,2
+PHI,Philadelphia Flyers,Metropolitan,31,26,0.41935483870967744,28,26,6,2
+SJS,San Jose Sharks,Pacific,31,26,0.41935483870967744,29,27,6,2
+DET,Detroit Red Wings,Atlantic,28,23,0.4107142857142857,30,30,8,0
+PIT,Pittsburgh Penguins,Metropolitan,28,22,0.39285714285714285,31,31,8,0
+VAN,Vancouver Canucks,Pacific,30,14,0.23333333333333334,32,32,8,0
